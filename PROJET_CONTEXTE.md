@@ -10,6 +10,21 @@
 
 ---
 
+## STATUT — fait foi pour les statuts (lu par Pilotage)
+
+```
+STATUT DU PROJET : En pause
+MISSION : Audit complet et corrections (2026-03-14) — Close
+IDÉES PARQUÉES :
+  - Buffs et effets bonus de production
+  - Coûts et économie de montée de niveau
+  - Persistance locale
+  - Harmonisation Artisan / Personnage
+  - Nettoyage documentaire (6 fichiers .md pour 5 maximum)
+  - Réécrire le README
+```
+*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+
 ## 1. IDENTITÉ
 
 | Champ | Valeur |
