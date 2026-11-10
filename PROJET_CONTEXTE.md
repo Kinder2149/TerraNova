@@ -4,7 +4,6 @@
 > Toute décision qui contredit ce fichier est interdite.
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
-**Version** : 1.0
 **Famille** : Perso
 **Dernière mise à jour** : 2026-08-06
 
@@ -15,15 +14,18 @@
 ```
 STATUT DU PROJET : En pause
 MISSION : Audit complet et corrections (2026-03-14) — Close
+REPRISE : décider si le prototype de colonie est repris ; si oui, ajouter la sauvegarde locale et l'économie de montée de niveau (voir section 10 de plan.md)
 IDÉES PARQUÉES :
   - Buffs et effets bonus de production
   - Coûts et économie de montée de niveau
   - Persistance locale
   - Harmonisation Artisan / Personnage
-  - Nettoyage documentaire (6 fichiers .md pour 5 maximum)
+  - (fait le 2026-11-10) Nettoyage documentaire : 3 .md rangés dans docs\
   - Réécrire le README
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+
+---
 
 ## 1. IDENTITÉ
 
@@ -33,9 +35,9 @@ IDÉES PARQUÉES :
 | Famille | Perso |
 | Type | Mobile/multi-plateforme (Flutter) |
 | Objectif (1 phrase) | Jeu de gestion de colonie : production de ressources, artisans affectés à des bâtiments, montée en niveau (XP), boucle de production par "tick". |
-| Statut | En pause depuis le 14/03/2026 — dernière mission (« audit complet et corrections ») close, rien depuis |
+| Statut | En pause depuis le 14/03/2026 — dernière mission (« audit complet et corrections ») close, rien depuis. Un commit du 20/08/2026 a régénéré les plugins Flutter (linux/macos/windows) et ce fichier, sans aucun changement de code métier : la pause reste réelle |
 | Utilisateurs | Aucun, prototype de jeu en développement |
-| Dernière mise à jour | Dernier commit git : "Ajout profil développeur" (14/03/2026) |
+| Dernière mise à jour | Dernier commit git : "chore: regeneration des plugins Flutter + contexte projet" (20/08/2026) — dernier commit de code métier réel : "Ajout profil développeur" (14/03/2026) |
 
 ---
 
@@ -117,20 +119,22 @@ TerraNova/
 | PROJET_CONTEXTE.md | ✅ créé le 2026-08-06 | |
 | README.md | ❌ boilerplate `flutter create` par défaut, jamais personnalisé | |
 | plan.md | Présent — journal d'une mission d'audit (14/03/2026), pas un CHANGELOG standard | |
-| INSTALLATION_GUIDE.md | Présent — guide d'installation générique | à évaluer si toujours utile |
-| installation_audit.md | Présent — rapport ponctuel `flutter doctor` du 14/03/2026, obsolète (ex: état des licences Android à cette date) | candidat à l'archivage |
+| docs\INSTALLATION_GUIDE.md | Rangé dans docs\ le 2026-11-10 — guide d'installation générique | à évaluer si toujours utile |
+| docs\installation_audit.md | Rangé dans docs\ le 2026-11-10 — rapport ponctuel `flutter doctor` du 14/03/2026, obsolète (ex: état des licences Android à cette date) | candidat à l'archivage |
 | installation_report.json | Présent — même nature que ci-dessus | candidat à l'archivage |
-| profil_developpeur_keamder.md | Présent — profil développeur généré automatiquement à partir du projet | hors-sujet pour ce fichier, doublon potentiel avec le profil Kinder global (`~/.claude/projects/V--DEV/memory/user_kinder.md`) |
+| docs\profil_developpeur_keamder.md | Rangé dans docs\ le 2026-11-10 — profil développeur généré automatiquement à partir du projet | hors-sujet pour ce fichier, doublon potentiel avec le profil Kinder global (`~/.claude/projects/V--DEV/memory/user_kinder.md`) |
 
-**⚠️ Dépassement de la règle "5 fichiers .md max"** : le projet en compte déjà 6 avant même ce fichier (README, plan, INSTALLATION_GUIDE, installation_audit, profil_developpeur_keamder) — 7 avec PROJET_CONTEXTE.md.
+**Mise à jour du 2026-11-10 : 3 fichiers rangés dans docs\, il reste 5 .md (README, plan, CLAUDE, PROJET_CONTEXTE, CHANGELOG).**
+
+**(ancien constat)** ⚠️ Dépassement de la règle "5 fichiers .md max"** : le projet en compte déjà 6 avant même ce fichier (README, plan, INSTALLATION_GUIDE, installation_audit, profil_developpeur_keamder) — 7 avec PROJET_CONTEXTE.md.
 
 ---
 
 ## 8. SESSION EN COURS
 
-**Graphify :** ☐ Absent → à initialiser si le projet reprend
-**Objectif de la session :** Audit de reprise (doc uniquement)
-**Résultat fin de session :** PROJET_CONTEXTE.md créé, écarts constatés consignés en backlog
+**Graphify :** ☑ Initialisé le 2026-09-07 (`graphify-out/GRAPH_REPORT.md`) dans le cadre d'un audit de reprise avant mise à jour du portfolio
+**Objectif de la session :** Confirmer objectivement le statut "en pause" avant de retirer le projet du portfolio
+**Résultat fin de session :** Confirmé — code non touché depuis le 14/03/2026 (le commit du 20/08 n'est qu'une régénération mécanique de plugins), et le jeu reste un prototype technique de la boucle de production (tick), sans persistance ni économie de progression : pas un jeu jouable au sens présentable. **Décision : retiré du portfolio** (`V:\DEV\PROJETS\applications_web\portfolio`).
 
 ---
 
