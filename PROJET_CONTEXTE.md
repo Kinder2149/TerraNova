@@ -120,9 +120,9 @@ TerraNova/
 | README.md | ❌ boilerplate `flutter create` par défaut, jamais personnalisé | |
 | plan.md | Présent — journal d'une mission d'audit (14/03/2026), pas un CHANGELOG standard | |
 | docs\INSTALLATION_GUIDE.md | Rangé dans docs\ le 2026-11-10 — guide d'installation générique | à évaluer si toujours utile |
-| docs\installation_audit.md | Rangé dans docs\ le 2026-11-10 — rapport ponctuel `flutter doctor` du 14/03/2026, obsolète (ex: état des licences Android à cette date) | candidat à l'archivage |
+| docsrchive\installation_audit.md | Rangé dans docsrchive\ le 2026-11-10 — rapport ponctuel `flutter doctor` du 14/03/2026, obsolète (ex: état des licences Android à cette date) | candidat à l'archivage |
 | installation_report.json | Présent — même nature que ci-dessus | candidat à l'archivage |
-| docs\profil_developpeur_keamder.md | Rangé dans docs\ le 2026-11-10 — profil développeur généré automatiquement à partir du projet | hors-sujet pour ce fichier, doublon potentiel avec le profil Kinder global (`~/.claude/projects/V--DEV/memory/user_kinder.md`) |
+| docsrchive\profil_developpeur_keamder.md | Rangé dans docsrchive\ le 2026-11-10 — profil développeur généré automatiquement à partir du projet | hors-sujet pour ce fichier, doublon potentiel avec le profil Kinder global (`~/.claude/projects/V--DEV/memory/user_kinder.md`) |
 
 **Mise à jour du 2026-11-10 : 3 fichiers rangés dans docs\, il reste 5 .md (README, plan, CLAUDE, PROJET_CONTEXTE, CHANGELOG).**
 
