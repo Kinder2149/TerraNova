@@ -5,11 +5,11 @@
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
 **Famille** : Perso
-**Dernière mise à jour** : 2026-08-06
+**Dernière mise à jour** : 2026-11-24
 
 ---
 
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
 STATUT DU PROJET : En pause
