@@ -20,7 +20,7 @@ IDÉES PARQUÉES :
   - Coûts et économie de montée de niveau
   - Persistance locale
   - Harmonisation Artisan / Personnage
-  - Réécrire le README
+  - [À faire] Réécrire le README
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
 
