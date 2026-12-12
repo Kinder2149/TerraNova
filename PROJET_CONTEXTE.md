@@ -13,8 +13,14 @@
 
 ```
 STATUT DU PROJET : En pause
-MISSION : Audit complet et corrections (2026-03-14) — Close
-REPRISE : décider si le prototype de colonie est repris ; si oui, ajouter la sauvegarde locale et l'économie de montée de niveau (voir section 10 de plan.md)
+MISSION : aucune
+REPRISE
+  Fait : audit complet et corrections du 2026-03-14 closes ; retiré du portfolio le 2026-09-07 (section 8).
+  Reste : décider si le prototype de colonie est repris.
+  Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : reprendre le prototype de colonie (sauvegarde locale, économie de montée de niveau) ou le laisser en pause ?
+  Branche : à vérifier
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
   - Buffs et effets bonus de production
   - Coûts et économie de montée de niveau
@@ -22,7 +28,6 @@ IDÉES PARQUÉES :
   - Harmonisation Artisan / Personnage
   - [À faire] Réécrire le README
 ```
-*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
 
 ---
 
@@ -49,6 +54,8 @@ IDÉES PARQUÉES :
 **Base de données :** Aucune persistance à ce stade (TODO listé : "Persistance locale (migrations pour rarity/producers)").
 
 **Services externes :** Aucun.
+
+**Services** : aucun
 
 ---
 
@@ -145,3 +152,17 @@ TerraNova/
 4. Aucun `CHANGELOG.md` — `plan.md` en tient lieu de façon informelle pour une seule mission ; à formaliser si le projet reprend au-delà de cette mission unique.
 5. Aucun `graphify-out/` — à initialiser avant toute reprise de fond (28 fichiers Dart, architecture en couches déjà présente).
 6. Reprendre la lecture de la section 10 (TODO) de `plan.md` avant toute nouvelle mission — plusieurs chantiers y sont déjà identifiés (buffs, économie de level-up, persistance, harmonisation Artisan vs Personnage).
+
+### Sorti du bloc STATUT le 2026-12-12
+```
+STATUT DU PROJET : En pause
+MISSION : Audit complet et corrections (2026-03-14) — Close
+REPRISE : décider si le prototype de colonie est repris ; si oui, ajouter la sauvegarde locale et l'économie de montée de niveau (voir section 10 de plan.md)
+IDÉES PARQUÉES :
+  - Buffs et effets bonus de production
+  - Coûts et économie de montée de niveau
+  - Persistance locale
+  - Harmonisation Artisan / Personnage
+  - [À faire] Réécrire le README
+*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+```
