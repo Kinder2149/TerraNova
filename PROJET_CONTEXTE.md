@@ -5,11 +5,11 @@
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
 **Famille** : Perso
-**Dernière mise à jour** : 2026-11-24
+**Dernière mise à jour** : 2026-12-16
 
 ---
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En pause
@@ -18,8 +18,8 @@ REPRISE
   Fait : audit complet et corrections du 2026-03-14 closes ; retiré du portfolio le 2026-09-07 (section 8).
   Reste : décider si le prototype de colonie est repris.
   Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : reprendre le prototype de colonie (sauvegarde locale, économie de montée de niveau) ou le laisser en pause ?
-  Branche : à vérifier
-  Date : 2026-12-12
+  Branche : master (dépôt Kinder2149/TerraNova)
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - Buffs et effets bonus de production
@@ -149,20 +149,8 @@ TerraNova/
 1. **Nettoyage documentaire prioritaire** : `installation_audit.md` et `installation_report.json` sont des rapports ponctuels périmés (état `flutter doctor` du 14/03) — à déplacer en archive ou supprimer pour redescendre sous la limite de 5 fichiers `.md`.
 2. `profil_developpeur_keamder.md` fait doublon conceptuel avec le profil Kinder global tenu dans la mémoire Claude Code — à archiver ici, la source de vérité du profil est ailleurs.
 3. `README.md` resté au boilerplate Flutter par défaut — à réécrire si le projet reprend.
-4. Aucun `CHANGELOG.md` — `plan.md` en tient lieu de façon informelle pour une seule mission ; à formaliser si le projet reprend au-delà de cette mission unique.
-5. Aucun `graphify-out/` — à initialiser avant toute reprise de fond (28 fichiers Dart, architecture en couches déjà présente).
+4. (Fait depuis : `CHANGELOG.md` existe ; `plan.md` reste le journal de la mission d'audit.)
+5. Graphe présent (`graphify-out/GRAPH_REPORT.md`, initialisé le 2026-09-07) ; à mettre à jour (`--update`) avant toute reprise de fond si le code a bougé.
 6. Reprendre la lecture de la section 10 (TODO) de `plan.md` avant toute nouvelle mission — plusieurs chantiers y sont déjà identifiés (buffs, économie de level-up, persistance, harmonisation Artisan vs Personnage).
 
-### Sorti du bloc STATUT le 2026-12-12
-```
-STATUT DU PROJET : En pause
-MISSION : Audit complet et corrections (2026-03-14) — Close
-REPRISE : décider si le prototype de colonie est repris ; si oui, ajouter la sauvegarde locale et l'économie de montée de niveau (voir section 10 de plan.md)
-IDÉES PARQUÉES :
-  - Buffs et effets bonus de production
-  - Coûts et économie de montée de niveau
-  - Persistance locale
-  - Harmonisation Artisan / Personnage
-  - [À faire] Réécrire le README
-*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
-```
+Mission « Audit complet et corrections » (2026-03-14) : close. Si le prototype de colonie est repris : ajouter la sauvegarde locale et l'économie de montée de niveau (voir section 10 de `plan.md`).

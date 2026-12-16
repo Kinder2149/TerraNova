@@ -1,5 +1,6 @@
 ﻿# CHANGELOG — TerraNova
 
+- 2026-12-16 : remise à plat de la fiche (mission Remise à plat des fiches)
 - 2026-11-30 — Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches ») : Type écrit devant 1 ligne d'idées (décision 46 de Pilotage).
 - 2026-11-29 — Ménage des idées parquées (accord de Kinder : « Oui, retire les 10 ») : Retirée : « (fait le 2026-11-10) Nettoyage documentaire : 3 .md rangés dans docs\ » (fait le 2026-11-10)
 - 2026-11-24 — Mise à plat (v7.7, lot 3) : statut unique En pause
